@@ -1064,15 +1064,15 @@ local mainPill = makeInstance("TextButton", {
 	ClipsDescendants = true,
 	AnchorPoint = Vector2.new(0.5, 0),
 	Position = UDim2.new(0.5, 0, 0, 14),
-	BackgroundColor3 = Color3.new(0.058823529630899429, 0.050980392843484879, 0.054901961237192154),
+	BackgroundColor3 = Color3.fromRGB(8, 35, 78),
 	BackgroundTransparency = 0.1,
 })
 makeInstance("UICorner", { Parent = mainPill, CornerRadius = UDim.new(0, 20) })
-makeInstance("UIStroke", { Parent = mainPill, Color = WHITE_COLOR, Transparency = 0.91 })
+makeInstance("UIStroke", { Parent = mainPill, Color = Color3.fromRGB(64, 160, 255), Transparency = 0.35 })
 makeInstance("ImageLabel", {
 	Parent = mainPill,
 	BackgroundTransparency = 1,
-	Image = "rbxassetid://93076575693709",
+	Image = "rbxassetid://111002604643179",
 	Position = UDim2.new(0, 13, 0, 10),
 	Size = UDim2.new(0, 20, 0, 20),
 })
